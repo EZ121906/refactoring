@@ -1,3 +1,4 @@
+8809dbe Refactored StatementPrinter, complting Task 2.1
 f8054a3 Refactored StatementPrinter
 1f52b18 Pasted git log, completing Task 1.2
 7632ced Fixed checkstyle errors, completing Task 1.1
