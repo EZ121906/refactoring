@@ -1,3 +1,6 @@
+d578b71 Extracted helper methods for remaining loops, completing Task 2.4
+d453414 Extracted helper method to format for usd, completing Task 2.3
+e3b0b92 Extracted helper method to format for usd, completing Task 2.3
 d0bc9d2 Extracted volumeCredits helper method, completing Task 2.2
 8809dbe Refactored StatementPrinter, complting Task 2.1
 f8054a3 Refactored StatementPrinter
