@@ -1,3 +1,4 @@
+d0bc9d2 Extracted volumeCredits helper method, completing Task 2.2
 8809dbe Refactored StatementPrinter, complting Task 2.1
 f8054a3 Refactored StatementPrinter
 1f52b18 Pasted git log, completing Task 1.2
