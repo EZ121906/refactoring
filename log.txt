@@ -1,3 +1,5 @@
+f8054a3 Refactored StatementPrinter
+1f52b18 Pasted git log, completing Task 1.2
 7632ced Fixed checkstyle errors, completing Task 1.1
 2b4f164 fixed tests for the not-for-credit tasks; parameter ordering and ensuring consistent line endings.
 ff5004e adding shortcut keys for Inline Variable (Re: Piazza question)
